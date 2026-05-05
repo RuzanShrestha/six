@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Postcard</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script&family=Playfair+Display&display=swap" rel="stylesheet">
+
+<style>
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        margin: 0;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: 'Playfair Display', serif;
+        overflow: hidden;
+    }
+
+    /* Background container */
+    .background {
+        position: fixed;
+        width: 100%;
+        height: 100%;
+        background: url("bg.png") no-repeat center center;
+        background-size: cover;
+        z-index: -2;
+    }
+
+    /* Dim overlay */
+    .overlay {
+        position: fixed;
+        width: 100%;
+        height: 100%;
+        background: rgba(0,0,0,0.25); /* subtle dim */
+        z-index: -1;
+    }
+
+    /* Postcard */
+    .postcard {
+        width: 90%;
+        max-width: 380px; /* perfect for iPhone width */
+        height: 75vh;
+        background: #fffdf9;
+        border-radius: 16px;
+        padding: 20px;
+        box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+        overflow-y: auto;
+
+        /* slight natural tilt */
+        transform: rotate(-2deg);
+        position: relative;
+    }
+
+    .title {
+        font-family: 'Dancing Script', cursive;
+        font-size: 24px;
+        margin-bottom: 10px;
+    }
+    .title img {
+    width: 100px;   /* adjust size if needed */
+    height: auto;
+}
+
+    .letter {
+        white-space: pre-line;
+        font-size: 14px;
+        line-height: 1.6;
+        color: #333;
+    }
+
+    /* Sticker */
+    .sticker {
+        position: absolute;
+        top: -30px;
+        right: -20px;
+        width: 120px;
+        transform: rotate(10deg);
+    }
+
+</style>
+</head>
+<body>
+
+<div class="background"></div>
+<div class="overlay"></div>
+
+<div class="postcard">
+    <img src="anr.png" class="sticker">
+
+    <div class="title">
+    <img src="flower.png" alt="flower">
+</div>
+
+    <div class="letter">
+Dear Anushka,
+Happy half anniversary, six months together and yet it feels like I have known you my whole life. Makes me think that we must have been together in our previous life as well. Six months together and I wish for many more months, years and lifetimes together with you.
+I love you so much. More than I ever have. Every second, every day I spend with you makes me love you more than I did before. I keep on falling for you every single day and I always will keep on falling for you.
+This might be our half anniversary but every single day I get to spend with you feels just as special and I hope I make you feel the same. I hope to make you and keep you smiling for the rest of my life, for my own selfish reasons cause I love to see you smile and it genuinely is the best view this universe could provide. And I promise to always do my best to achieve it.
+I love the universe for helping me find you and I hope it helps me find you in our other lives as well.
+I love my time with you and you make me so happy. Happiest that i have ever been tbh. Looking back, the happiest days of my life and the most favourite days of my life have been the ones that i have spent with you, mero Anushka. I love you so much and you are a great girlfriend. Every moment I got to spend with you are very special and will always live on in my head. I wish to do everything with you for a reason and the reason is that you make everything so much better for me.
+Six months together huh.. but many many more to come. I wish to spend all of our days together. I want to wake up next to you, I want to sleep next to you and do everything in between with you mero baby.
+I am yours and all of my love is yours
+I know that the last few months have been hard, and the next few months are going to be hard too but being with you and having a chance at the future with you make everything so so so worth it. I wish for it everyday and every chance i get. I will always do my best to be better.
+Honestly it aches to live without you sometimes and I am not exaggerating. There is so so much that i long to do with you. there is so much that i ache to tell you everyday. So much that i feel for you that it grows heavy within me and it feels so painful to keep it locked within my own heart. ig thats why my heart gets heavy when i realise i do not have you here with me. I need you here with me. 
+You awaken something in myself that i never new existed. A version of myself that i would not have wanted to lose. You have made me so happy and I had honestly never seen myself like that.
+You came into my life and became my calm in this whole chaos. like the breath in my lungs. I wish to live in this feeling forever.
+you are not just beside me but within me always in my thoughts. I miss you so bad.
+    </div>
+</div>
+
+</body>
+</html>
